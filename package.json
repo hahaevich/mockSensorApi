@@ -3,5 +3,8 @@
   "version": "1.0.0",
   "scripts": {
     "start": "bun server.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.14"
   }
 }
