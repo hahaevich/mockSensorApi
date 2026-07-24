@@ -32,9 +32,31 @@ bun server.ts
 
 ---
 
+## Публичный доступ (ngrok)
+
+```bash
+
+ngrok http 3000
+
+```
+
+Полученный url подставить в home_work_5/script/condition-check.js 
+
+---
+
 ## Эндпоинт
 
 GET /v1/sensors/:id/conditions
+
+---
+
+## Пример запроса
+
+```bash
+
+curl https://abc123.ngrok-free.dev/v1/sensors/sensor-001/conditions
+
+```
 
 ---
 
@@ -69,15 +91,16 @@ GET /v1/sensors/:id/conditions
 
 ---
 
-## Деплой
-
-Развёрнут на Railway: https://fkktymocksensorapi-production.up.railway.app
-
----
-
 ## Технологии
 
 Bun — JavaScript/TypeScript runtime
 Встроенный HTTP-сервер (Bun.serve)
+Ngrok — проброс локального порта в интернет
+
+---
+
+## Лицензия
+
+UNLICENSED
 
 ---
